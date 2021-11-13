@@ -1,0 +1,1 @@
+This page contains rules and guidelines for members and maintainers, as well as defining roles.
