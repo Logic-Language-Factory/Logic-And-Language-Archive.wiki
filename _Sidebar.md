@@ -1,4 +1,4 @@
 Introduction
 * [[About|About]]
-* [[Rules|Rules]]
+* [[Rules|Rules]]  
 Featured
