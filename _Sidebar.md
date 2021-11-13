@@ -1,4 +1,6 @@
 Introduction
+<a>
 * [[About|About]]
-* [[Rules|Rules]]  
+* [[Rules|Rules]]
+</a>
 Featured
