@@ -1,3 +1,5 @@
 [[Introduction|Introduction]]
-* Test
-** Test 2
+* [[About|About]]
+* [[Rules|Rules]]
+* [[Structure|Structure]]
+* [[Featured|Featured]]
