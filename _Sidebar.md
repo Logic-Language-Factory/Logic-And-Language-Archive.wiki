@@ -1,5 +1,4 @@
 [[Introduction|Introduction]]
 * [[About|About]]
 * [[Rules|Rules]]
-* [[Structure|Structure]]
 * [[Featured|Featured]]
