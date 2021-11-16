@@ -6,6 +6,8 @@ The Logic and Language Factory is an unofficial organization held at Stony Brook
 * Student led archival of the history and fields of Logic, Language, Math and Philosophy on the Logic and Language Archive
 * Connecting students with faculty and other organizations
 </a>  
+
 ## Mission  
+
 ## Helpful Links  
 [[Discord|https://discord.gg/rt8jQFjDBk]]
