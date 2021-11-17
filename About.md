@@ -8,6 +8,13 @@ The Logic and Language Factory is an unofficial organization held at Stony Brook
 </a>  
 
 ## Mission  
+Our mission is to engage current students in subjects from a deeper and more interdisciplinary approach than the traditional classroom setting, and prepare current and future students for their career.
+
+## This Archive
+The Logic And Language Archive is a project that has several moving parts. But the main goal is to give students an opportunity to explore and future students have a place to refer to and use to help study and explore themselves. It allows students to record their own articles about topics and fields, curate, edit, and maintain current and future articles. This includes articles about math, logic, language, philosophy, and significant figures. They will also be able to build their own biography page about themselves and their interests.
+
+## This GitHub 
+GitHub will be a tool to archive, post, and maintain the projects that students create in teams or by themselves. It is meant to be a single place for other students, faculty, employers, and organizations to find all the amazing projects that students create outside of the classroom.
 
 ## Helpful Links  
 [[Discord|https://discord.gg/rt8jQFjDBk]]
