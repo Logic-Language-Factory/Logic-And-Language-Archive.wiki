@@ -20,4 +20,4 @@ The Logic And Language Archive is a project that has several moving parts. But t
 GitHub will be a tool to archive, post, and maintain the projects that students create in teams or by themselves. It is meant to be a single place for other students, faculty, employers, and organizations to find all the amazing projects that students create outside of the classroom.
 
 ## Helpful Links  
-[[Discord|https://discord.gg/rt8jQFjDBk]]
+[Discord](https://discord.gg/rt8jQFjDBk)
